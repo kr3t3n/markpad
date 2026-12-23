@@ -84,7 +84,7 @@ It works offline as a Progressive Web App (PWA) and can be installed on desktop 
 
 ### Prerequisites
 
-- Node.js 18+
+- Node.js 20.19+
 - npm
 
 ### Install & Run
